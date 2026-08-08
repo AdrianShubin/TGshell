@@ -1,0 +1,4 @@
+telethon
+pycryptodome
+argon2-cffi
+prompt_toolkit
